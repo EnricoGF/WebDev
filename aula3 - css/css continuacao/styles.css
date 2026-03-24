@@ -1,0 +1,45 @@
+body {
+    background-color: beige;
+    font-size: large;
+    font-style:italic;
+    margin: 8px;
+}
+
+#id {
+    font-size: xx-large;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:rgb(215, 234, 250);
+    background-color: rgb(164, 171, 184);
+    border-radius: 10px;
+    height: 40px;
+    width: 300px;
+    text-align: center;
+}
+
+.classe {
+    font-size: xx-large;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:rgb(215, 250, 220);
+    background-color: rgb(78, 99, 73);
+    border-radius: 10px;
+    font-style: normal;
+}
+
+h2 {
+    border-bottom: 2px solid red;
+}
+.title {
+    border-bottom: 2px solid blue;
+}
+#another-title {
+    border-bottom: 2px solid green;
+}
+.bg-image {
+    background-image:url(../img/ponte.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 700px;
+}
+.font-italic {
+    font-style: bold;
+}

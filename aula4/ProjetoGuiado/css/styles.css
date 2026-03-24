@@ -1,0 +1,99 @@
+html {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ddd;
+}
+.bold {
+    font-weight: bold;
+}
+
+/* Container principal */
+.container {
+    max-width: 1100px;
+    background-color: #fff;
+    padding: 20px 50px;
+    position: relative;
+    margin:50px auto;
+    border-radius: 10px;
+    box-shadow: 10px 15px 1px #888;
+}
+
+
+/* Header */
+.header {
+    text-align: center;
+}
+.main-title {
+    font-size: 50px;
+    text-shadow: 2px 2px 2px darkgray;
+}
+.main-paragraph {
+    font-style: italic;
+}
+
+/* Imagem central */
+.feature-image {
+    text-align: center;
+    margin-top: 30px;
+}
+.large-image {
+    border-radius: 10px;
+}
+
+.biography-container {
+    padding: 25px 0px;
+    margin: 25px 0px;
+    border-top: 1px dashed #ddd;
+    border-bottom: 1px dashed #ddd;
+}
+
+
+/* Quotes container */
+.quotes-container {
+    border-radius: 10px;
+    background-color: #ddd;
+    padding: 30px;
+}
+.quotes-container blockquote {
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+}
+.quotes-container p {
+    font-style: italic;
+    text-align: center;
+}
+
+
+/* Band Members container */
+.members-container li{
+    height: 30px;
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 5px;
+}
+
+
+/* Mídia */
+.media-container a {
+    text-decoration: none;
+}
+.media-container {
+    padding: 25px 0px;
+    margin: 25px 0px;
+    border-top: 1px dashed #ddd;
+    border-bottom: 1px dashed #ddd;
+    text-align: center;
+}
+.media-container img{
+    height: 50px;
+    margin-right: 20px;
+}
+
+
+/* Footer */
+.footer {
+    text-align: center;
+    font-size: 10px;
+}
